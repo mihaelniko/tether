@@ -11,7 +11,7 @@ python3 tests/make_fake_phone.py "$WORK/phone" >/dev/null 2>&1 || { echo "could 
 echo device > "$WORK/state"
 python3 tests/fake_adbd.py "$WORK/phone" "$PORT" --state-file "$WORK/state" --rate 40000000 ${FAKE_ARGS:-} >"$WORK/fake.log" 2>&1 &
 FAKE=$!
-trap 'kill $FAKE 2>/dev/null; chmod -R u+rwx "$WORK/phone" 2>/dev/null' EXIT
+trap 'kill $FAKE 2>/dev/null; chmod -R u+rwx "$WORK/phone" 2>/dev/null; rm -rf "$WORK/phone" "$WORK/cache" "$OUT/fetched"' EXIT
 sleep 0.5
 rm -rf "$OUT"
 ANDROID_ADB_SERVER_PORT=$PORT TETHER_STATE_FILE="$WORK/state" TETHER_SELFTEST="$OUT" \
