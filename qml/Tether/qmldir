@@ -1,0 +1,24 @@
+module Tether
+singleton Theme 1.0 Theme.qml
+singleton Tips 1.0 Tips.qml
+Icon 1.0 Icon.qml
+Txt 1.0 Txt.qml
+Hint 1.0 Hint.qml
+TipLayer 1.0 TipLayer.qml
+IconButton 1.0 IconButton.qml
+PillButton 1.0 PillButton.qml
+Field 1.0 Field.qml
+ThinScrollBar 1.0 ThinScrollBar.qml
+Spinner 1.0 Spinner.qml
+KindBadge 1.0 KindBadge.qml
+Sidebar 1.0 Sidebar.qml
+TopBar 1.0 TopBar.qml
+FileList 1.0 FileList.qml
+FileRow 1.0 FileRow.qml
+PreviewPane 1.0 PreviewPane.qml
+TransfersView 1.0 TransfersView.qml
+EmptyState 1.0 EmptyState.qml
+DeviceStates 1.0 DeviceStates.qml
+Toasts 1.0 Toasts.qml
+ContextMenu 1.0 ContextMenu.qml
+Kbd 1.0 Kbd.qml
